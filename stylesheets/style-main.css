@@ -1,0 +1,39 @@
+body {
+    font-family: Roboto !important;
+    margin: 0;
+}
+
+.main {
+    display: flex;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    background-color: #1F2937;
+    
+}
+
+.right-side {
+    display: flex;
+    gap: 10px;
+    color: #E5E6E7;
+    font-size: 18px;
+    padding-top: 5px;
+}
+
+.header-logo {
+    font-weight: 900;
+    color: #F9FAF8;
+    font-size: 24px;
+    padding-top: 5px;
+}
+
+.container-one {
+    display: flex;
+    justify-content: space-around;   
+    background-color: #1F2937;
+}
+.first-part, .second-part {
+
+}
