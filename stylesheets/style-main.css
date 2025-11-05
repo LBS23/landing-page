@@ -1,5 +1,5 @@
 body {
-    font-family: Roboto !important;
+    font-family: Roboto, sans-serif !important;
     margin: 0;
 }
 
@@ -9,31 +9,188 @@ body {
 
 .header {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     background-color: #1F2937;
+    padding-top: 5px;
     
 }
 
 .right-side {
     display: flex;
-    gap: 10px;
     color: #E5E6E7;
     font-size: 18px;
-    padding-top: 5px;
+    gap: 20px;
+    margin-right: 10px;
 }
 
 .header-logo {
     font-weight: 900;
     color: #F9FAF8;
     font-size: 24px;
-    padding-top: 5px;
+    margin-left: 10px;
 }
 
 .container-one {
     display: flex;
     justify-content: space-around;   
     background-color: #1F2937;
+    gap: 15px;
+    padding: 100px 10px 100px;
 }
-.first-part, .second-part {
+.first-part {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.first-part h2{
+    color: #F9FAF8;
+    font-size: 42px;
+    margin: 0;
+}
+.first-part p {
+    color: #E5E7EB;
+    font-size: 18px;
+    margin: 0;
+}
 
+.first-part button {
+    background-color: #3882F6;
+    border-radius: 10px;
+    color: #F9FAF8;
+    font-weight: 900;
+    border: 0;
+    align-self: flex-start;
+    padding: 10px 30px;
 }
+
+.img-wrapper {
+    background-color: #ddd;
+}
+.img-wrapper img {
+    max-height: 250px;
+    max-width: 500px;
+}
+
+.container-two {
+    display: flex;
+    flex-direction: column;
+}
+
+.container-two h2 {
+    text-align: center;
+    font-size: 42px;
+}
+.container-two .image-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-left: 10px;
+    margin-right: 10px;
+    flex: 0 1 auto;
+    gap: 52px;
+    margin-bottom: 30px;
+}
+.placeholder {
+    border-style: solid;
+    border-color: #3882F6;
+    border-radius: 10px;
+    height: 150px;
+    max-width: 150px;
+    text-align: center;
+    align-content: center;
+}
+.image-container p {
+    max-width: 156px;
+    margin: 0;
+}
+.image-one, .image-two,
+.image-three, .image-four {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.container-three {
+    display: flex;
+    flex-direction: column;
+    background-color: #E5E7EB;
+    padding: 100px;
+}
+
+.container-three p {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    margin: 0;
+}
+.container-three .quote-footer {
+    align-self: flex-end;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.container-four {
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+}
+
+.container-four .descendant-container {
+    display: flex;
+    background-color: #3882F6;
+    height: 155px;
+    border-radius: 10px;
+    gap: 20px;
+} 
+
+.descendant-container h2 {
+    color: #F9FAF8;
+    margin: 0;
+}
+.descendant-container p {
+    color: #E5E7EB;
+    margin: 0;
+}
+
+.left-container-part {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 100px;
+}
+
+.right-container-part {
+    display: flex;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+
+.last-button {
+    background-color: #3882F6;
+    border: solid;
+    border-color: white;
+    color: white;
+    border-width: 2px;
+    border-radius: 10px;
+    align-self: center;
+    flex-shrink: 0;
+    height: 40px;
+    width: 100px;
+    margin: auto;
+    
+}
+
+.page-footer {
+    display: flex;
+    background-color: #1F2937;
+    font-size: 18px;
+    color: #E5E7EB;
+    text-align: center;
+    padding: 10px;
+}
+.page-footer p {
+    align-self: center;
+    margin-left: auto;
+    margin-right: auto;
+ }
